@@ -34,10 +34,11 @@ installed it works fully **offline**.
 
 ## Levels & sources
 
-Levels follow the CEFR. A1–B1 vocabulary is aligned with the official Goethe-Institut
-Wortlisten and mined from real course material (Netzwerk-family A1–B1.1); B2–C2 follows
-Goethe/telc exam-preparation conventions and frequency in edited German (quality press,
-academic prose). All content went through independent proofreading passes before release.
+Levels follow the CEFR. A1–B1 vocabulary and level assignments are aligned with the
+official Goethe-Institut Wortlisten (linked below); B2–C2 follows Goethe/telc
+exam-preparation conventions and frequency in edited German (quality press, academic
+prose). All example sentences, definitions and mnemonics are original to this project,
+and all content went through independent proofreading passes before release.
 
 ## The method (why it works)
 
