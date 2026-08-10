@@ -2,11 +2,19 @@
 
 # Wortschatz — Dein Weg zu C2 🇩🇪
 
-A free, open-source German trainer that runs entirely in your browser — from your first
+[![Live](https://img.shields.io/badge/Live-GitHub%20Pages-2a78d6)](https://jeelswami.github.io/wortschatz-trainer/)
+![PWA](https://img.shields.io/badge/PWA-works%20offline-5a0fc8)
+![Stack](https://img.shields.io/badge/Stack-single%20HTML%20file%2C%20no%20server-1baf7a)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+[![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey)](LICENSE)
+
+**Deployed at: [jeelswami.github.io/wortschatz-trainer](https://jeelswami.github.io/wortschatz-trainer/)**
+
+A free, open-source German trainer that runs entirely in your browser, from your first
 „Hallo“ to near-native C2. No account, no server, no tracking: your progress lives in
 your browser's local storage.
 
-**[▶ Use it here](https://jeelswami.github.io/wortschatz-trainer/)** — or install it as an app:
+**[▶ Use it here](https://jeelswami.github.io/wortschatz-trainer/)**, or install it as an app:
 it's a PWA. On Android: Chrome menu → *Install app*. On iPhone/iPad: Safari → Share →
 *Add to Home Screen*. On desktop: click the install icon in the address bar. Once
 installed it works fully **offline**.
@@ -22,6 +30,8 @@ installed it works fully **offline**.
 | **Fortschritt** | Streak, mastery stats, per-level progress, backup export/import |
 | **Fahrplan** | A phased long-term strategy to C1/C2 with tickable milestones |
 | **Hilfe** | How everything works, incl. the science behind the method |
+
+![A Lernen session: an A1 verb card showing sein, with reveal and hint buttons and the der/die/das gender-color legend](screenshot-lernen.png)
 
 ## The deck (1,000+ cards, A1→C2)
 
