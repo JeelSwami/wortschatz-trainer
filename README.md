@@ -79,7 +79,7 @@ example sentence with translation).
 - Language standards: genders, plurals, verb forms and orthography follow Duden conventions. All example sentences, definitions and mnemonics are original; no textbook or dictionary content is reproduced.
 - Learning science: Ebbinghaus, *Über das Gedächtnis* (1885); Roediger & Karpicke, "Test-Enhanced Learning", *Psychological Science* (2006); Cepeda et al., "Distributed Practice in Verbal Recall Tasks", *Psychological Bulletin* (2006); Paivio's dual-coding theory. The scheduler is a simplified SM-2 variant (Woźniak/SuperMemo), in the tradition of Leitner's box system.
 - Curriculum shape: follows the CEFR (Council of Europe); topic coverage informed by modern German coursebook curricula.
-- Tooling: designed and developed with the assistance of Claude (Anthropic). Every generated card, grammar topic and test question was proofread and its answers verified before release.
+- Quality control: every card, grammar topic and test question was proofread and its answers verified before release.
 
 ## Privacy & ethics
 
