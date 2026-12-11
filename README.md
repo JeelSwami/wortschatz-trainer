@@ -24,7 +24,7 @@ installed it works fully **offline**.
 | Tab | What it does |
 |---|---|
 | **Lernen** | Daily spaced-repetition session: due reviews + new cards from *your* level |
-| **Wörterbuch** | Browse/search 1,612 cards; filter by level (A1–C2), word type and topic; add your own |
+| **Wörterbuch** | Browse/search 2,063 cards; filter by level (A1–C2), word type and topic; add your own |
 | **Grammatik** | A1→C2 grammar in 53 topics with tables, examples and common-mistake warnings |
 | **Test** | Einstufungstest: 30 questions that place you between A1 and C2 and point you at your gaps |
 | **Fortschritt** | Streak, mastery stats, per-level progress, backup export/import |
@@ -33,7 +33,7 @@ installed it works fully **offline**.
 
 ![A Lernen session: an A1 verb card showing sein, with reveal and hint buttons and the der/die/das gender-color legend](screenshot-lernen.png)
 
-## The deck (1,612 cards, A1→C2)
+## The deck (2,063 cards, A1→C2)
 
 - Nouns are color-coded by gender (der blue, die red, das green) and always shown with the plural.
 - Verbs show three forms: *stiehlt · stahl · hat gestohlen*, the er/sie/es form of the Präsens, the Präteritum and the Perfekt with its auxiliary (haben or sein). With the infinitive, these forms give all six German tenses. The Hilfe tab shows how.

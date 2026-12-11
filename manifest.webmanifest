@@ -1,7 +1,7 @@
 {
   "name": "Wortschatz — Dein Weg zu C2",
   "short_name": "Wortschatz",
-  "description": "Free German trainer from A1 to C2: 1,600+ verified flashcards with spaced repetition, grammar, placement test and everyday German. Works offline; all data stays on your device.",
+  "description": "Free German trainer from A1 to C2: 2,000+ verified flashcards with spaced repetition, grammar, placement test and everyday German. Works offline; all data stays on your device.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
